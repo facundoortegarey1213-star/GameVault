@@ -292,7 +292,6 @@ const juegos = [
       { titulo: "New Super Mario Bros. Wii", duracion: { principal: "7 h", extras: "10 h", completo: "16.5 h" }, anio: 2009, genero: "Plataformas", desarrolladora: "Nintendo EAD" },
       { titulo: "Super Smash Bros. Brawl", duracion: { principal: "11.5 h", extras: "21 h", completo: "66 h" }, anio: 2008, genero: "Lucha / Plataformas", desarrolladora: "Sora Ltd. / Game Arts" },
       { titulo: "Kirby's Return to Dream Land", duracion: { principal: "6.5 h", extras: "9 h", completo: "13 h" }, anio: 2011, genero: "Plataformas", desarrolladora: "HAL Laboratory" },
-      { titulo: "Donkey Kong Country Returns", duracion: { principal: "11 h", extras: "15 h", completo: "23 h" }, anio: 2010, genero: "Plataformas", desarrolladora: "Retro Studios" },
       { titulo: "Super Mario Galaxy", duracion: { principal: "13 h", extras: "18 h", completo: "33.5 h" }, anio: 2007, genero: "Plataformas 3D", desarrolladora: "Nintendo EAD Tokyo" },
       { titulo: "Xenoblade Chronicles", duracion: { principal: "67.5 h", extras: "88 h", completo: "148 h" }, anio: 2010, genero: "JRPG / Acción", desarrolladora: "Monolith Soft" },
       { titulo: "No More Heroes", duracion: { principal: "11 h", extras: "15 h", completo: "21 h" }, anio: 2007, genero: "Acción / Hack and Slash", desarrolladora: "Grasshopper Manufacture" },
@@ -313,7 +312,7 @@ const juegos = [
       { titulo: "New Super Mario Bros.", duracion: { principal: "7 h", extras: "9 h", completo: "13 h" }, anio: 2006, genero: "Plataformas", desarrolladora: "Nintendo EAD" },
       { titulo: "Castlevania: Portrait of Ruin", duracion: { principal: "10 h", extras: "13 h", completo: "20 h" }, anio: 2006, genero: "Metroidvania / Acción", desarrolladora: "Konami" },
       { titulo: "Dragon Quest V: Hand of the Heavenly Bride", duracion: { principal: "30.5 h", extras: "38 h", completo: "48 h" }, anio: 2008, genero: "JRPG", desarrolladora: "ArtePiazza / Square Enix" },
-      { titulo: "GTA: Chinatown Wars", duracion: { principal: "11 h", extras: "13 h", completo: "20 h" }, anio: 2009, genero: "Acción / Mundo Abierto", desarrolladora: "Rockstar Leeds" },
+      
       { titulo: "Elite Beat Agents", duracion: { principal: "7 h", extras: "9 h", completo: "14 h" }, anio: 2006, genero: "Rítmico", desarrolladora: "iNiS / Nintendo" },
       { titulo: "Mario & Luigi: Bowser's Inside Story", duracion: { principal: "22.5 h", extras: "27 h", completo: "33 h" }, anio: 2009, genero: "JRPG / Acción", desarrolladora: "AlphaDream" },
       { titulo: "Ace Attorney - Trials and Tribulations", duracion: { principal: "20 h", extras: "21 h", completo: "22 h" }, anio: 2007, genero: "Aventura Visual / Misterio", desarrolladora: "Capcom" },
@@ -361,26 +360,27 @@ const juegos = [
       { titulo: "Syphon Filter: Dark Mirror", duracion: { principal: "7.5 h", extras: "9 h", completo: "12 h" }, anio: 2006, genero: "TPS / Sigilo", desarrolladora: "Bend Studio" },
       { titulo: "Tekken 5: Dark Resurrection", duracion: { principal: "1.5 h", extras: "4 h", completo: "16 h" }, anio: 2006, genero: "Lucha", desarrolladora: "Bandai Namco Games" },
       { titulo: "Monster Hunter Portable 3rd", duracion: { principal: "63.5 h", extras: "172 h", completo: "380 h" }, anio: 2010, genero: "Action RPG", desarrolladora: "Capcom" },
-      { titulo: "Persona 1", duracion: { principal: "31.5 h", extras: "39 h", completo: "56 h" }, anio: 2009, genero: "JRPG", desarrolladora: "Atlus" }
+      { titulo: "Persona 1", duracion: { principal: "31.5 h", extras: "39 h", completo: "56 h" }, anio: 2009, genero: "JRPG", desarrolladora: "Atlus" },
+      { titulo: "GTA: Chinatown Wars", duracion: { principal: "11 h", extras: "15 h", completo: "28 h" }, anio: 2009, genero: "Acción / Mundo Abierto", desarrolladora: "Rockstar Leeds" }
     ]
   },
   {
     consola: "Nintendo 3DS",
     lista: [
       { titulo: "3D Shinobi III", duracion: { principal: "2 h", extras: "3 h", completo: "4 h" }, anio: 2013, genero: "Acción / Plataformas", desarrolladora: "M2 / SEGA" },
-      { titulo: "Dragon Quest Monsters: Terry's Wonderland 3D", duracion: { principal: "27 h", extras: "45 h", completo: "88 h" }, anio: 2012, genero: "JRPG / Captura de Monstruos", desarrolladora: "Square Enix" },
-      { titulo: "Dragon Quest VIII", duracion: { principal: "61.5 h", extras: "85 h", completo: "130 h" }, anio: 2015, genero: "JRPG", desarrolladora: "Level-5 / Square Enix" },
+      { titulo: "Donkey Kong Country Returns 3D", duracion: { principal: "11 h", extras: "17 h", completo: "27 h" }, anio: 2013, genero: "Plataformas 2D", desarrolladora: "Monster Games" },
+      { titulo: "New Super Mario Bros. 2", duracion: { principal: "5.5 h", extras: "11 h", completo: "20 h" }, anio: 2012, genero: "Plataformas 2D", desarrolladora: "Nintendo EAD" },
       { titulo: "The Legend of Zelda: A Link Between Worlds", duracion: { principal: "13.5 h", extras: "17 h", completo: "23 h" }, anio: 2013, genero: "Acción / Aventura", desarrolladora: "Nintendo EAD" },
       { titulo: "Super Mario 3D Land", duracion: { principal: "7 h", extras: "10 h", completo: "19 h" }, anio: 2011, genero: "Plataformas 3D", desarrolladora: "Nintendo EAD Tokyo" },
       { titulo: "Fire Emblem: Awakening", duracion: { principal: "28 h", extras: "36 h", completo: "62 h" }, anio: 2012, genero: "RPG Táctico", desarrolladora: "Intelligent Systems" },
-      { titulo: "Shovel Knight", duracion: { principal: "7 h", extras: "9 h", completo: "16 h" }, anio: 2014, genero: "Plataformas / Acción", desarrolladora: "Yacht Club Games" },
+      { titulo: "Sonic Boom: Shattered Crystal", duracion: { principal: "8.5 h", extras: "11 h", completo: "16 h" }, anio: 2014, genero: "Plataformas 2D / Acción-aventura", desarrolladora: "Sanzaru Games" },
       { titulo: "Super Smash Bros. for 3DS", duracion: { principal: "2.5 h", extras: "12 h", completo: "41 h" }, anio: 2014, genero: "Lucha / Plataformas", desarrolladora: "Bandai Namco Studios / Sora Ltd." },
       { titulo: "Pushmo", duracion: { principal: "10 h", extras: "14 h", completo: "20 h" }, anio: 2011, genero: "Puzle", desarrolladora: "Intelligent Systems" },
       { titulo: "Metroid: Samus Returns", duracion: { principal: "11 h", extras: "13 h", completo: "17 h" }, anio: 2017, genero: "Metroidvania / Acción", desarrolladora: "MercurySteam / Nintendo" },
       { titulo: "Mutant Mudds: Super Challenge", duracion: { principal: "4 h", extras: "6 h", completo: "8 h" }, anio: 2016, genero: "Plataformas", desarrolladora: "Renegade Kid" },
       { titulo: "Pokémon Sun", duracion: { principal: "32.5 h", extras: "50 h", completo: "106 h" }, anio: 2016, genero: "JRPG / Captura de Monstruos", desarrolladora: "Game Freak" },
       { titulo: "Mario Kart 7", duracion: { principal: "3.5 h", extras: "8 h", completo: "24 h" }, anio: 2011, genero: "Carreras", desarrolladora: "Nintendo EAD / Retro Studios" },
-      { titulo: "Kid Icarus: Uprising", duracion: { principal: "9.5 h", extras: "14 h", completo: "26 h" }, anio: 2012, genero: "TPS / Rail Shooter", desarrolladora: "Project Sora" }
+      { titulo: "Kirby: Triple Deluxe", duracion: { principal: "7.5 h", extras: "11.5 h", completo: "25 h" }, anio: 2014, genero: "Plataformas / Acción", desarrolladora: "HAL Laboratory" }
     ]
   },
   {
@@ -389,21 +389,19 @@ const juegos = [
       { titulo: "Half-Life", duracion: { principal: "11.5 h", extras: "13 h", completo: "15 h" }, anio: 1998, genero: "FPS / Ciencia Ficción", desarrolladora: "Valve" },
       { titulo: "Ship of Harkinian (Ocarina of Time)", duracion: { principal: "26.5 h", extras: "31 h", completo: "38 h" }, anio: 2022, genero: "Acción / Aventura", desarrolladora: "Harbour Masters" },
       { titulo: "Battlefield 1942", duracion: { principal: "12 h", extras: "15 h", completo: "20 h" }, anio: 2002, genero: "FPS / Bélico", desarrolladora: "DICE" },
-      
-     
+
       { titulo: "Dragon Ball Xenoverse", duracion: { principal: "17 h", extras: "26 h", completo: "51 h" }, anio: 2015, genero: "Lucha / Action RPG", desarrolladora: "Dimps" },
       { titulo: "Celeste", duracion: { principal: "8 h", extras: "12 h", completo: "35 h" }, anio: 2018, genero: "Plataformas", desarrolladora: "Maddy Makes Games" },
       { titulo: "Cuphead", duracion: { principal: "10.5 h", extras: "13 h", completo: "25 h" }, anio: 2017, genero: "Run and Gun / Acción", desarrolladora: "Studio MDHR" },
       { titulo: "Pariah", duracion: { principal: "6.5 h", extras: "8 h", completo: "9.5 h" }, anio: 2005, genero: "FPS", desarrolladora: "Digital Extremes" },
       { titulo: "Max Payne 1", duracion: { principal: "8 h", extras: "9 h", completo: "11 h" }, anio: 2001, genero: "TPS / Acción", desarrolladora: "Remedy Entertainment" },
       { titulo: "Medal of Honor: Allied Assault", duracion: { principal: "7.5 h", extras: "8.5 h", completo: "9.5 h" }, anio: 2002, genero: "FPS / Bélico", desarrolladora: "2015, Inc." },
-     
+
       { titulo: "Doom 3", duracion: { principal: "11 h", extras: "12 h", completo: "14 h" }, anio: 2004, genero: "FPS / Survival Horror", desarrolladora: "id Software" },
       { titulo: "F.E.A.R.", duracion: { principal: "8 h", extras: "9 h", completo: "11 h" }, anio: 2005, genero: "FPS / Terror", desarrolladora: "Monolith Productions" },
       { titulo: "Company of Heroes 1", duracion: { principal: "15.5 h", extras: "20 h", completo: "32 h" }, anio: 2006, genero: "Estrategia (RTS)", desarrolladora: "Relic Entertainment" },
       { titulo: "Hitman: Blood Money", duracion: { principal: "13 h", extras: "15 h", completo: "20 h" }, anio: 2006, genero: "Sigilo / Acción", desarrolladora: "IO Interactive" },
-,
-{ titulo: "2 Ship 2 Harkinian (Majora's Mask)", duracion: { principal: "20.5 h", extras: "25 h", completo: "30 h" }, anio: 2024, genero: "Acción / Aventura", desarrolladora: "Harbour Masters" },
+      { titulo: "2 Ship 2 Harkinian (Majora's Mask)", duracion: { principal: "20.5 h", extras: "25 h", completo: "30 h" }, anio: 2024, genero: "Acción / Aventura", desarrolladora: "Harbour Masters" },
       { titulo: "Perfect Dark", duracion: { principal: "9.5 h", extras: "13 h", completo: "20 h" }, anio: 2000, genero: "FPS / Sigilo", desarrolladora: "Rare" },
       { titulo: "The Binding of Isaac: Rebirth", duracion: { principal: "11.5 h", extras: "50 h", completo: "426 h" }, anio: 2014, genero: "Roguelike / Puzle", desarrolladora: "Nicalis / Edmund McMillen" },
       { titulo: "Left 4 Dead 1", duracion: { principal: "6 h", extras: "9 h", completo: "43 h" }, anio: 2008, genero: "FPS / Supervivencia", desarrolladora: "Valve / Turtle Rock Studios" },
@@ -412,13 +410,13 @@ const juegos = [
       { titulo: "Blasphemous 2", duracion: { principal: "14 h", extras: "19 h", completo: "27 h" }, anio: 2023, genero: "Metroidvania / Hack and Slash", desarrolladora: "The Game Kitchen" },
       { titulo: "Tomb Raider (2013)", duracion: { principal: "11.5 h", extras: "15 h", completo: "21 h" }, anio: 2013, genero: "Acción / Aventura", desarrolladora: "Crystal Dynamics" },
       { titulo: "Assassin's Creed Brotherhood", duracion: { principal: "15 h", extras: "22 h", completo: "37 h" }, anio: 2010, genero: "Acción / Sigilo", desarrolladora: "Ubisoft Montreal" },
-     
+
       { titulo: "Just Cause 2", duracion: { principal: "18 h", extras: "34 h", completo: "75 h" }, anio: 2010, genero: "Acción / Mundo Abierto", desarrolladora: "Avalanche Studios" },
       { titulo: "Mirror's Edge", duracion: { principal: "6 h", extras: "7 h", completo: "9 h" }, anio: 2008, genero: "Plataformas / FPS", desarrolladora: "DICE" },
       { titulo: "Dead Cells", duracion: { principal: "14.5 h", extras: "29 h", completo: "90 h" }, anio: 2018, genero: "Roguelite / Metroidvania", desarrolladora: "Motion Twin" },
       { titulo: "Shovel Knight", duracion: { principal: "7 h", extras: "9 h", completo: "16 h" }, anio: 2014, genero: "Plataformas / Acción", desarrolladora: "Yacht Club Games" },
       { titulo: "Inside", duracion: { principal: "3.5 h", extras: "4 h", completo: "4.5 h" }, anio: 2016, genero: "Plataformas / Puzle", desarrolladora: "Playdead" },
-      
+
       { titulo: "Deus Ex: Human Revolution", duracion: { principal: "21.5 h", extras: "31 h", completo: "49 h" }, anio: 2011, genero: "Action RPG / Sigilo", desarrolladora: "Eidos-Montréal" },
       { titulo: "Animal Well", duracion: { principal: "7.5 h", extras: "13 h", completo: "20 h" }, anio: 2024, genero: "Metroidvania / Puzle", desarrolladora: "Shared Memory" },
       { titulo: "Ori and the Blind Forest: Definitive Edition", duracion: { principal: "8 h", extras: "11 h", completo: "15 h" }, anio: 2016, genero: "Metroidvania / Plataformas", desarrolladora: "Moon Studios" },
@@ -427,7 +425,6 @@ const juegos = [
       { titulo: "Ōkami HD", duracion: { principal: "33.5 h", extras: "43 h", completo: "64 h" }, anio: 2012, genero: "Acción / Aventura", desarrolladora: "Clover Studio / HexaDrive" },
       { titulo: "Max Payne 3", duracion: { principal: "12 h", extras: "14 h", completo: "18 h" }, anio: 2012, genero: "TPS / Acción", desarrolladora: "Rockstar Studios" },
       { titulo: "Sonic Colors: Ultimate", duracion: { principal: "4.5 h", extras: "6 h", completo: "9 h" }, anio: 2021, genero: "Plataformas", desarrolladora: "Blind Squirrel Games" },
-      { titulo: "Assassin's Creed III", duracion: { principal: "16 h", extras: "27 h", completo: "54 h" }, anio: 2012, genero: "Acción / Aventura", desarrolladora: "Ubisoft Montreal" },
       { titulo: "TMNT: Shredder's Revenge", duracion: { principal: "2.5 h", extras: "3.5 h", completo: "7.5 h" }, anio: 2022, genero: "Beat 'em up", desarrolladora: "Tribute Games" },
       { titulo: "StarCraft II: Wings of Liberty", duracion: { principal: "15 h", extras: "18 h", completo: "26 h" }, anio: 2010, genero: "Estrategia (RTS)", desarrolladora: "Blizzard Entertainment" },
       { titulo: "Fallout: New Vegas", duracion: { principal: "27.5 h", extras: "47 h", completo: "96 h" }, anio: 2010, genero: "Action RPG / Mundo Abierto", desarrolladora: "Obsidian Entertainment" },
@@ -445,20 +442,18 @@ const juegos = [
       { titulo: "Enslaved: Odyssey to the West", duracion: { principal: "9.5 h", extras: "11 h", completo: "13 h" }, anio: 2010, genero: "Acción / Aventura", desarrolladora: "Ninja Theory" },
       { titulo: "Alice: Madness Returns", duracion: { principal: "13.5 h", extras: "15 h", completo: "18 h" }, anio: 2011, genero: "Plataformas / Acción", desarrolladora: "Spicy Horse" },
       { titulo: "The Walking Dead", duracion: { principal: "11.5 h", extras: "12 h", completo: "13 h" }, anio: 2012, genero: "Aventura Gráfica", desarrolladora: "Telltale Games" },
-     
+
       { titulo: "Spec Ops: The Line", duracion: { principal: "6 h", extras: "7 h", completo: "9 h" }, anio: 2012, genero: "TPS / Acción", desarrolladora: "Yager Development" },
       { titulo: "BioShock Infinite", duracion: { principal: "11.5 h", extras: "14 h", completo: "27 h" }, anio: 2013, genero: "FPS / Ciencia Ficción", desarrolladora: "Irrational Games" },
       { titulo: "Metro: Last Light", duracion: { principal: "10 h", extras: "11 h", completo: "14 h" }, anio: 2013, genero: "FPS / Survival Horror", desarrolladora: "4A Games" },
-      
-  
+
       { titulo: "The Stanley Parable", duracion: { principal: "1.5 h", extras: "3.5 h", completo: "26 h" }, anio: 2013, genero: "Aventura / Narrativo", desarrolladora: "Galactic Cafe" },
       { titulo: "Assassin's Creed 2", duracion: { principal: "19 h", extras: "25 h", completo: "36 h" }, anio: 2009, genero: "Acción / Aventura", desarrolladora: "Ubisoft Montreal" },
       { titulo: "Mega Man 3 (Legacy Collection)", duracion: { principal: "2.5 h", extras: "3 h", completo: "4 h" }, anio: 2015, genero: "Plataformas / Acción", desarrolladora: "Digital Eclipse" },
       { titulo: "Final Fantasy VI Pixel Remaster", duracion: { principal: "35 h", extras: "41 h", completo: "52 h" }, anio: 2022, genero: "JRPG", desarrolladora: "Square Enix" },
-    
+
       { titulo: "PAC-MAN WORLD 2 Re-PAC", duracion: { principal: "6.5 h", extras: "8 h", completo: "12 h" }, anio: 2025, genero: "Plataformas 3D", desarrolladora: "Bandai Namco Studios" },
-      
-      { titulo: "Turok 2 Remastered", duracion: { principal: "12.5 h", extras: "14 h", completo: "17 h" }, anio: 2015, genero: "FPS / Acción", desarrolladora: "Nightdive Studios" },
+
       { titulo: "Shadow Man Remastered", duracion: { principal: "17.5 h", extras: "21 h", completo: "26 h" }, anio: 2021, genero: "Acción / Aventura", desarrolladora: "Nightdive Studios" },
       { titulo: "LEGO Indiana Jones: The Original Adventures", duracion: { principal: "27 h", extras: "35 h", completo: "52 h" }, anio: 2008, genero: "Acción / Aventura", desarrolladora: "TT Games" },
       { titulo: "DMC HD Collection (DMC 1)", duracion: { principal: "6 h", extras: "8 h", completo: "14 h" }, anio: 2018, genero: "Hack and Slash", desarrolladora: "Capcom" },
@@ -467,7 +462,6 @@ const juegos = [
       { titulo: "Manhunt 2", duracion: { principal: "6.5 h", extras: "8 h", completo: "10 h" }, anio: 2007, genero: "Sigilo / Survival Horror", desarrolladora: "Rockstar Vienna" },
       { titulo: "Sonic Adventure 2", duracion: { principal: "9.5 h", extras: "13 h", completo: "20 h" }, anio: 2012, genero: "Plataformas 3D", desarrolladora: "Sonic Team" },
       { titulo: "Prince of Persia: The Sands of Time", duracion: { principal: "9 h", extras: "10 h", completo: "12 h" }, anio: 2003, genero: "Acción / Plataformas", desarrolladora: "Ubisoft Montreal" },
-      { titulo: "Bayonetta", duracion: { principal: "11.5 h", extras: "14 h", completo: "23 h" }, anio: 2017, genero: "Hack and Slash", desarrolladora: "PlatinumGames" },
       { titulo: "Vanquish", duracion: { principal: "6 h", extras: "8 h", completo: "12 h" }, anio: 2017, genero: "TPS / Acción", desarrolladora: "PlatinumGames" },
       { titulo: "The Wonderful 101", duracion: { principal: "18 h", extras: "23 h", completo: "35 h" }, anio: 2020, genero: "Acción / Hack and Slash", desarrolladora: "PlatinumGames" },
       { titulo: "Dragon's Dogma: Dark Arisen", duracion: { principal: "32.5 h", extras: "54 h", completo: "116 h" }, anio: 2016, genero: "Action RPG", desarrolladora: "Capcom" },
