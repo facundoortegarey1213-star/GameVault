@@ -221,7 +221,6 @@ const juegos = [
      
       { titulo: "Guilty Gear X Plus", duracion: { principal: "2 h", extras: "4 h", completo: "12 h" }, anio: 2001, genero: "Lucha", desarrolladora: "Arc System Works" },
       { titulo: "God Hand", duracion: { principal: "13 h", extras: "18 h", completo: "29 h" }, anio: 2006, genero: "Beat 'em up", desarrolladora: "Clover Studio" },
-      { titulo: "Peter Jackson's King Kong", duracion: { principal: "6 h", extras: "7 h", completo: "8.5 h" }, anio: 2005, genero: "Acción / FPS", desarrolladora: "Ubisoft Montpellier" },
       { titulo: "Psychonauts", duracion: { principal: "12 h", extras: "14 h", completo: "18 h" }, anio: 2005, genero: "Plataformas 3D", desarrolladora: "Double Fine Productions" }
     ]
   },
@@ -312,21 +311,22 @@ const juegos = [
       { titulo: "New Super Mario Bros.", duracion: { principal: "7 h", extras: "9 h", completo: "13 h" }, anio: 2006, genero: "Plataformas", desarrolladora: "Nintendo EAD" },
       { titulo: "Castlevania: Portrait of Ruin", duracion: { principal: "10 h", extras: "13 h", completo: "20 h" }, anio: 2006, genero: "Metroidvania / Acción", desarrolladora: "Konami" },
       { titulo: "Dragon Quest V: Hand of the Heavenly Bride", duracion: { principal: "30.5 h", extras: "38 h", completo: "48 h" }, anio: 2008, genero: "JRPG", desarrolladora: "ArtePiazza / Square Enix" },
-      
-      { titulo: "Elite Beat Agents", duracion: { principal: "7 h", extras: "9 h", completo: "14 h" }, anio: 2006, genero: "Rítmico", desarrolladora: "iNiS / Nintendo" },
-      { titulo: "Mario & Luigi: Bowser's Inside Story", duracion: { principal: "22.5 h", extras: "27 h", completo: "33 h" }, anio: 2009, genero: "JRPG / Acción", desarrolladora: "AlphaDream" },
-      { titulo: "Ace Attorney - Trials and Tribulations", duracion: { principal: "20 h", extras: "21 h", completo: "22 h" }, anio: 2007, genero: "Aventura Visual / Misterio", desarrolladora: "Capcom" },
-      { titulo: "Professor Layton and the Curious Village", duracion: { principal: "12 h", extras: "14 h", completo: "17 h" }, anio: 2007, genero: "Puzle / Aventura", desarrolladora: "Level-5" },
+      { titulo: "Mario Kart DS", duracion: { principal: "5 h", extras: "11 h", completo: "24 h" }, anio: 2005, genero: "Carreras de karts", desarrolladora: "Nintendo EAD" },
+      { titulo: "Super Mario 64 DS", duracion: { principal: "14 h", extras: "23 h", completo: "29 h" }, anio: 2004, genero: "Plataformas / Acción y aventura", desarrolladora: "Nintendo EAD" },
+      { titulo: "Mario & Luigi: Partners in Time", duracion: { principal: "17 h", extras: "20 h", completo: "26 h" }, anio: 2005, genero: "RPG / Acción por turnos", desarrolladora: "AlphaDream / Nintendo SPD" },
+      { titulo: "Sonic Rush", duracion: { principal: "5 h", extras: "8 h", completo: "11 h" }, anio: 2005, genero: "Plataformas / Acción", desarrolladora: "Sonic Team / Dimps" },
       { titulo: "Jump Ultimate Stars", duracion: { principal: "9.5 h", extras: "20 h", completo: "62 h" }, anio: 2006, genero: "Lucha", desarrolladora: "Ganbarion" },
-      { titulo: "SMT: Devil Survivor", duracion: { principal: "31.5 h", extras: "55 h", completo: "78 h" }, anio: 2009, genero: "RPG Táctico", desarrolladora: "Atlus" },
+      { titulo: "Pokémon Mystery Dungeon: Exploradores del Cielo", duracion: { principal: "25 h", extras: "56 h", completo: "174 h" }, anio: 2009, genero: "RPG / Dungeon Crawler", desarrolladora: "Chunsoft" },
       { titulo: "Ninja Gaiden: Dragon Sword", duracion: { principal: "6 h", extras: "7 h", completo: "10 h" }, anio: 2008, genero: "Acción / Hack and Slash", desarrolladora: "Team Ninja" },
       { titulo: "Trauma Center: Under the Knife 2", duracion: { principal: "9.5 h", extras: "11 h", completo: "13 h" }, anio: 2008, genero: "Simulación / Puzle", desarrolladora: "Vanguard Works / Atlus" },
       { titulo: "Lock's Quest", duracion: { principal: "13.5 h", extras: "16 h", completo: "20 h" }, anio: 2008, genero: "Estrategia / Tower Defense", desarrolladora: "5th Cell" },
       { titulo: "Sonic Colors", duracion: { principal: "4.5 h", extras: "6 h", completo: "8.5 h" }, anio: 2010, genero: "Plataformas", desarrolladora: "Dimps / Sonic Team" },
-      { titulo: "Age of Empires: The Age of Kings", duracion: { principal: "18 h", extras: "25 h", completo: "35 h" }, anio: 2006, genero: "Estrategia por Turnos", desarrolladora: "Backbone Entertainment" },
+      { titulo: "The World Ends with You", duracion: { principal: "25 h", extras: "45 h", completo: "132 h" }, anio: 2007, genero: "RPG de acción", desarrolladora: "Jupiter / Square Enix" },
       { titulo: "Yoshi's Island DS", duracion: { principal: "9.5 h", extras: "12 h", completo: "16 h" }, anio: 2006, genero: "Plataformas", desarrolladora: "Artoon" },
       { titulo: "Diddy Kong Racing DS", duracion: { principal: "6.5 h", extras: "10 h", completo: "16 h" }, anio: 2007, genero: "Carreras", desarrolladora: "Rare" },
-      { titulo: "Kirby: Squeak Squad", duracion: { principal: "5 h", extras: "7 h", completo: "10 h" }, anio: 2006, genero: "Plataformas", desarrolladora: "Flagship / HAL Laboratory" }
+      { titulo: "Kirby: Squeak Squad", duracion: { principal: "5 h", extras: "7 h", completo: "10 h" }, anio: 2006, genero: "Plataformas", desarrolladora: "Flagship / HAL Laboratory" },
+      { titulo: "Scribblenauts", duracion: { principal: "8 h", extras: "14 h", completo: "19 h" }, anio: 2009, genero: "Puzzle / Acción", desarrolladora: "5th Cell" },
+      { titulo: "Pokémon White Version 2", duracion: { principal: "63 h", extras: "66 h", completo: "116 h" }, anio: 2012, genero: "RPG / Aventura por turnos", desarrolladora: "Game Freak" },
     ]
   },
   {
