@@ -396,7 +396,7 @@ const juegos = [
 
       { titulo: "Spec Ops: The Line", duracion: { principal: "6 h", extras: "7 h", completo: "9 h" }, anio: 2012, genero: "TPS / Acción", desarrolladora: "Yager Development" },
 
-      { titulo: "The Stanley Parable", duracion: { principal: "1.5 h", extras: "3.5 h", completo: "26 h" }, anio: 2013, genero: "Aventura / Narrativo", desarrolladora: "Galactic Cafe" },
+      
 
 
       { titulo: "LEGO Indiana Jones: The Original Adventures", duracion: { principal: "27 h", extras: "35 h", completo: "52 h" }, anio: 2008, genero: "Acción / Aventura", desarrolladora: "TT Games" },
