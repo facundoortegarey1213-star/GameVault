@@ -1,31 +1,5 @@
 const juegos = [
   {
-    consola: "Arcade",
-    lista: [
-      { titulo: "Golden Axe", duracion: { principal: "1 h", extras: "1 h 15 min", completo: "1.5 h" }, anio: 1989, genero: "Beat 'em up / Fantasía", desarrolladora: "SEGA" },
-      { titulo: "Strider", duracion: { principal: "1 h", extras: "2 h", completo: "3 h" }, anio: 1989, genero: "Hack and Slash / Acción", desarrolladora: "Capcom" },
-      { titulo: "Ikari Warriors", duracion: { principal: "1 h", extras: "1.5 h", completo: "1.5 h" }, anio: 1986, genero: "Run and Gun", desarrolladora: "SNK" },
-      { titulo: "Jackal", duracion: { principal: "55 min", extras: "1.5 h", completo: "2 h" }, anio: 1986, genero: "Run and Gun", desarrolladora: "Konami" },
-      { titulo: "Rolling Thunder 2", duracion: { principal: "58 min", extras: "1 h 20 min", completo: "1.5 h" }, anio: 1990, genero: "Run and Gun / Acción", desarrolladora: "Namco" },
-      { titulo: "Sunset Riders", duracion: { principal: "1 h", extras: "1.5 h", completo: "3.5 h" }, anio: 1991, genero: "Run and Gun / Western", desarrolladora: "Konami" },
-      { titulo: "Time Crisis", duracion: { principal: "53 min", extras: "1 h 15 min", completo: "2.5 h" }, anio: 1995, genero: "Rail Shooter", desarrolladora: "Namco" },
-      { titulo: "Shadow Warriors (Ninja Gaiden)", duracion: { principal: "45 min", extras: "1 h", completo: "3 h" }, anio: 1988, genero: "Beat 'em up / Acción", desarrolladora: "Tecmo" },
-      { titulo: "Alien Storm", duracion: { principal: "51 min", extras: "2 h", completo: "3.5 h" }, anio: 1990, genero: "Beat 'em up / Ciencia Ficción", desarrolladora: "SEGA" },
-      { titulo: "Blood Bros.", duracion: { principal: "37 min", extras: "2 h 11 min", completo: "2.5 h" }, anio: 1990, genero: "Shooter / Western", desarrolladora: "TAD Corporation" },
-      { titulo: "The Simpsons Arcade Game", duracion: { principal: "49 min", extras: "1 h 15 min", completo: "1.5 h" }, anio: 1991, genero: "Beat 'em up", desarrolladora: "Konami" },
-      { titulo: "Captain Commando", duracion: { principal: "47 min", extras: "55 min", completo: "1 h" }, anio: 1991, genero: "Beat 'em up / Ciencia Ficción", desarrolladora: "Capcom" },
-      { titulo: "X-Men (1992)", duracion: { principal: "1 h", extras: "1 h 15 min", completo: "2 h" }, anio: 1992, genero: "Beat 'em up / Superhéroes", desarrolladora: "Konami" },
-      { titulo: "Samurai Shodown", duracion: { principal: "1 h", extras: "2 h", completo: "6 h" }, anio: 1993, genero: "Lucha", desarrolladora: "SNK" },
-      { titulo: "Shock Troopers", duracion: { principal: "1 h", extras: "2.5 h", completo: "5 h" }, anio: 1997, genero: "Run and Gun", desarrolladora: "Saurus / SNK" },
-      { titulo: "Knights of the Round", duracion: { principal: "1 h", extras: "1.5 h", completo: "3 h" }, anio: 1991, genero: "Beat 'em up / Hack and Slash", desarrolladora: "Capcom" },
-      { titulo: "The Punisher", duracion: { principal: "1 h", extras: "1.5 h", completo: "2.5 h" }, anio: 1993, genero: "Beat 'em up", desarrolladora: "Capcom" },
-      { titulo: "The King of Dragons", duracion: { principal: "1 h", extras: "1.5 h", completo: "3 h" }, anio: 1991, genero: "Beat 'em up / Fantasía", desarrolladora: "Capcom" },
-      { titulo: "Dungeons & Dragons: Tower of Doom", duracion: { principal: "1 h", extras: "2.5 h", completo: "5 h" }, anio: 1993, genero: "Beat 'em up / RPG", desarrolladora: "Capcom" },
-      { titulo: "Cadillacs and Dinosaurs", duracion: { principal: "1 h", extras: "1.5 h", completo: "3 h" }, anio: 1993, genero: "Beat 'em up", desarrolladora: "Capcom" },
-      { titulo: "Alien vs. Predator", duracion: { principal: "1 h", extras: "1.5 h", completo: "3.5 h" }, anio: 1994, genero: "Beat 'em up / Ciencia Ficción", desarrolladora: "Capcom" }
-    ]
-  },
-  {
     consola: "NES",
     lista: [
       { titulo: "The Legend of Zelda", duracion: { principal: "8 h", extras: "8.5 h", completo: "9.5 h" }, anio: 1986, genero: "Acción / Aventura", desarrolladora: "Nintendo" },
