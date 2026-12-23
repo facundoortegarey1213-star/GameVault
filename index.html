@@ -25,24 +25,12 @@
         </div>
     </section>
 
-    <!-- Panel de Stats -->
-    <div id="panel-estadisticas" class="card-stats">
-        <h2>📊 Mis Stats</h2>
-        <div class="grid-stats">
-            <p>⭐ Nota media: <strong id="stat-nota">0/5</strong></p>
-            <p>🏆 Más jugada: <strong id="stat-consola">-</strong></p>
-        </div>
-    </div>
 
-    <!-- SECCIÓN TOP 10 FAVORITOS -->
-    <section id="seccion-top10" class="top10-container">
-        <h2>🏆 Top 10 Favoritos (Hall of Fame)</h2>
-        <p style="color: #aaa; font-size: 0.9em; margin-bottom: 15px;">Elegí tus 10 juegos preferidos de la vida.</p>
 
-        <div id="lista-top10" class="top10-grid">
-            <!-- Se genera automáticamente desde JS -->
-        </div>
-    </section>
+    <input type="text" id="buscador" placeholder="Buscar juego...">
+    <button id="juego-aleatorio">🎲 ¿Qué juego voy a jugar?</button>
+
+    <div id="resultado-aleatorio"></div>
 
     <main>
         <h2>Selecciona una consola</h2>
@@ -77,33 +65,7 @@
 
     <div id="ultimos-completados"></div>
 
-    <!-- Logros -->
-    <div id="contenedor-logros">
-        <h2>🏆 Logros Desbloqueados</h2>
-        <div id="grid-logros">
-            <div class="logro bloqueado" id="logro-1">
-                <span class="emoji">🥉</span>
-                <div class="logro-info">
-                    <h4>Primer Paso</h4>
-                    <p>Completá 1 juego</p>
-                </div>
-            </div>
-            <div class="logro bloqueado" id="logro-10">
-                <span class="emoji">🥈</span>
-                <div class="logro-info">
-                    <h4>Gamer Dedicado</h4>
-                    <p>Completá 10 juegos</p>
-                </div>
-            </div>
-            <div class="logro bloqueado" id="logro-25">
-                <span class="emoji">🥇</span>
-                <div class="logro-info">
-                    <h4>Coleccionista</h4>
-                    <p>Completá 25 juegos</p>
-                </div>
-            </div>
-        </div>
-    </div>
+    
 
     <div style="margin: 15px 0;">
         <button class="boton-archivo" onclick="exportarProgreso()">💾 Exportar progreso</button>
@@ -112,11 +74,7 @@
     </div>
 
     <div id="porcentaje"></div>
-    <input type="text" id="buscador" placeholder="Buscar juego...">
-    <button id="juego-aleatorio">🎲 ¿Qué consola voy a jugar?</button>
-
-    <div id="resultado-aleatorio"></div>
-
+    
     <div id="lista-juegos"></div>
 
     <script src="juegos.js"></script>

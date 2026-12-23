@@ -480,3 +480,164 @@ header p {
         justify-content: center;
     }
 }
+/* ===== ESTILO STEAM - Parte 1: Colores ===== */
+body {
+    background: linear-gradient(180deg, #1b2838, #0f1620);
+    background-attachment: fixed;
+    color: #c7d5e0;
+}
+
+header {
+    background: #171a21;
+    border-bottom: 2px solid #66c0f4;
+}
+
+h1, h2 {
+    color: #ffffff;
+}
+
+#lista-juegos,
+#resultado-aleatorio,
+.card-jugando {
+    background: #16202d;
+    border: 1px solid #2a475e;
+}
+
+#lista-juegos p {
+    background-color: #1f3044;
+}
+
+#lista-juegos p:hover {
+    background-color: #2a475e;
+}
+
+.boton-archivo,
+#juego-aleatorio {
+    background-color: #2a475e;
+    border-color: #66c0f4;
+}
+
+.boton-archivo:hover,
+#juego-aleatorio:hover {
+    background-color: #417a9b;
+}
+/* ===== ESTILO STEAM - Parte 2: Encabezado ===== */
+header {
+    padding: 14px;
+}
+
+header h1 {
+    font-size: 32px;
+}
+
+header p {
+    font-size: 14px;
+    margin: 4px 0 0;
+}
+/* ===== ESTILO STEAM - Parte 3: Jugando ahora ===== */
+.card-jugando {
+    max-width: 500px;
+    padding: 16px;
+    border-color: #66c0f4;
+}
+
+.contenido-jugando {
+    flex-direction: column;
+    gap: 4px;
+}
+
+.contenido-jugando h2 {
+    margin: 0;
+    color: #66c0f4;
+}
+
+.contenido-jugando .consola-tag {
+    margin: 0;
+}
+/* ===== ESTILO STEAM - Parte 4: Consolas ===== */
+.consolas {
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 12px;
+    padding: 16px 30px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.consolas button {
+    background-color: #16202d;
+    border: 1px solid #2a475e;
+    border-bottom-width: 4px;
+    border-radius: 6px;
+    padding: 12px;
+    font-size: 14px;
+    box-shadow: none;
+}
+
+.consolas button:hover {
+    background-color: #2a475e;
+    transform: translateY(-3px);
+}
+
+/* Línea de color según la marca */
+.consolas button.nintendo    { border-bottom-color: #e60012; }
+.consolas button.playstation { border-bottom-color: #2f6fed; }
+.consolas button.sega        { border-bottom-color: #00a2ff; }
+.consolas button.psp         { border-bottom-color: #a04dcc; }
+.consolas button.pc          { border-bottom-color: #2ecc40; }
+/* ===== ESTILO STEAM - Parte 5: Lista, fichas y ruleta ===== */
+#lista-juegos p {
+    border-radius: 4px;
+    margin: 6px 0;
+}
+
+#lista-juegos p:hover {
+    transform: none;
+}
+
+.btn-ficha {
+    background: #2a475e;
+    color: #66c0f4;
+    border: 1px solid #66c0f4;
+    border-radius: 4px;
+    box-shadow: none;
+}
+
+.btn-ficha:hover {
+    background: #66c0f4;
+    color: #0f1620;
+    box-shadow: none;
+}
+
+.ficha-card {
+    background: #0f1620 !important;
+    border: 1px solid #2a475e !important;
+    text-align: left;
+}
+
+#lista-juegos .ficha-card p,
+#lista-juegos .ficha-card p:hover {
+    background: transparent;
+    padding: 4px;
+}
+
+.ficha-card [style*="#1a1a1a"] {
+    background: #16202d !important;
+}
+
+.ficha-card select,
+.ficha-card input,
+.ficha-card textarea {
+    background: #1f3044 !important;
+    border-color: #2a475e !important;
+}
+
+#resultado-aleatorio {
+    font-size: 18px;
+    line-height: 1.5;
+    border-color: #66c0f4;
+}
+
+/* Que no aparezca una caja vacía antes de usar la ruleta */
+#resultado-aleatorio:empty {
+    display: none;
+}

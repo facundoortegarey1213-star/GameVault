@@ -234,8 +234,30 @@ botones.forEach(boton => {
 
 // --- Cambiar Estado ---
 function cambiarEstadoJuego(nombreJuego, estado) {
+    const estabaCompletado = localStorage.getItem(nombreJuego) === "completado";
+
+    if (estado === "Completado" && !estabaCompletado) {
+        guardarJuego(nombreJuego, true);
+    } else if (estado !== "Completado" && estabaCompletado) {
+        guardarJuego(nombreJuego, false);
+    }
+
     localStorage.setItem(`${nombreJuego}_estado`, estado);
+    actualizarPantallaJuego(nombreJuego);
     cargarJuegoActual();
+}
+
+// Hace que la casilla, el menú y el contador muestren lo mismo
+function actualizarPantallaJuego(nombreJuego) {
+    const tarjeta = document.getElementById(`horas-${nombreJuego}`)?.closest(".contenedor-juego");
+    if (!tarjeta) return;
+
+    tarjeta.querySelector("input[type='checkbox']").checked = localStorage.getItem(nombreJuego) === "completado";
+    tarjeta.querySelector(".ficha-card select").value = localStorage.getItem(nombreJuego + "_estado") || "Pendiente";
+
+    const casillas = document.querySelectorAll("#lista-juegos input[type='checkbox']");
+    const marcadas = document.querySelectorAll("#lista-juegos input[type='checkbox']:checked");
+    contador.textContent = "Completados: " + marcadas.length + "/" + casillas.length;
 }
 
 // --- Guardar Datos ---
@@ -266,13 +288,13 @@ function guardarJuego(juego, marcado) {
         localStorage.setItem(juego + "_estado", "Pendiente");
     }
 
+    actualizarPantallaJuego(juego);
     actualizarProgresoTotal();
     mostrarUltimosCompletados();
     verificarLogros();
     actualizarEstadisticas();
     cargarJuegoActual();
 }
-
 // --- Importar / Exportar ---
 function exportarProgreso() {
     let datos = {};
@@ -377,58 +399,67 @@ function actualizarEstadisticas() {
 }
 
 // --- Buscador ---
+
+// Abre la consola de un juego y muestra su ficha
+function irAJuego(nombreJuego, consola) {
+    const boton = Array.from(botones).find(b => coincideConsola(consola, b.textContent.trim()));
+    if (!boton) return;
+    boton.click();
+
+    const tarjeta = document.getElementById(`horas-${nombreJuego}`)?.closest(".contenedor-juego");
+    if (!tarjeta) return;
+    tarjeta.querySelector(".ficha-card").style.display = "block";
+    tarjeta.scrollIntoView({ behavior: "smooth", block: "center" });
+}
+
 if (buscador) {
     buscador.addEventListener("input", () => {
-        let texto = buscador.value.toLowerCase().trim();
+        const texto = buscador.value.toLowerCase().trim();
+        listaJuegos.innerHTML = "";
 
-        if (texto === "") {
-            listaJuegos.innerHTML = "";
+        if (texto === "") return;
+
+        const resultados = obtenerTodosLosJuegos().filter(j => j.nombre.toLowerCase().includes(texto));
+
+        if (resultados.length === 0) {
+            listaJuegos.innerHTML = "<p>No se encontraron juegos con ese nombre.</p>";
             return;
         }
 
-        const todosLosJuegos = obtenerTodosLosJuegos();
-        let resultados = [];
+        resultados.forEach(juego => {
+            const estado = localStorage.getItem(juego.nombre) === "completado"
+                ? "✅ Completado"
+                : "⬜ Pendiente";
+            const duracion = juego.duracion?.principal ? ` ⏱️ ${juego.duracion.principal}` : "";
+            const nombreEscapado = juego.nombre.replace(/'/g, "\\'");
 
-        todosLosJuegos.forEach(juego => {
-            if (juego.nombre.toLowerCase().includes(texto)) {
-                let estado = localStorage.getItem(juego.nombre) === "completado"
-                    ? "✅ Completado"
-                    : "⬜ Pendiente";
-
-                const durPrincipal = typeof juego.duracion === 'object' && juego.duracion !== null ? juego.duracion.principal : juego.duracion;
-                const duracionStr = durPrincipal ? ` ⏱️ ${durPrincipal}` : '';
-                resultados.push(`${juego.nombre}${duracionStr} (<strong>${juego.consola}</strong>) — ${estado}`);
-            }
+            listaJuegos.innerHTML += `
+                <p>${juego.nombre}${duracion} (<strong>${juego.consola}</strong>) — ${estado}
+                <button type="button" class="btn-ficha" onclick="irAJuego('${nombreEscapado}', '${juego.consola}')">📋 Ficha</button></p>
+            `;
         });
-
-        listaJuegos.innerHTML = "";
-
-        if (resultados.length > 0) {
-            resultados.forEach(juego => {
-                listaJuegos.innerHTML += `<p>${juego}</p>`;
-            });
-        } else {
-            listaJuegos.innerHTML = "<p>No se encontraron juegos con ese nombre.</p>";
-        }
     });
 }
 
 // --- Últimos Completados ---
+
+// Convierte un texto "día/mes/año" en una fecha que se puede comparar
+function convertirAFecha(texto) {
+    const [dia, mes, anio] = texto.split("/");
+    return new Date(anio, mes - 1, dia);
+}
+
 function mostrarUltimosCompletados() {
     let completados = [];
-    const todosLosJuegos = obtenerTodosLosJuegos();
 
-    todosLosJuegos.forEach(juego => {
-        let fecha = localStorage.getItem(juego.nombre + "_fecha");
+    obtenerTodosLosJuegos().forEach(juego => {
+        const fecha = localStorage.getItem(juego.nombre + "_fecha");
         if (fecha) {
-            completados.push({
-                nombre: juego.nombre,
-                fecha: fecha
-            });
+            completados.push({ nombre: juego.nombre, fecha: fecha });
         }
     });
 
-    let zona = document.getElementById("ultimos-completados");
+    const zona = document.getElementById("ultimos-completados");
     if (!zona) return;
 
     zona.innerHTML = "<h2>🏆 Últimos completados</h2>";
@@ -438,7 +469,10 @@ function mostrarUltimosCompletados() {
         return;
     }
 
-    completados.slice(-5).reverse().forEach(juego => {
+    // Ordenar de la fecha más nueva a la más vieja
+    completados.sort((a, b) => convertirAFecha(b.fecha) - convertirAFecha(a.fecha));
+
+    completados.slice(0, 5).forEach(juego => {
         zona.innerHTML += `
             <p>
             🎮 <strong>${juego.nombre}</strong><br>
@@ -447,50 +481,88 @@ function mostrarUltimosCompletados() {
         `;
     });
 }
-
 // --- Ruleta Aleatoria ---
+
+// Convierte un texto como "8 h", "45 min" o "14½h" en un número de horas
+function convertirAHoras(texto) {
+    if (!texto) return 999;
+    const numero = parseFloat(texto.replace("½", ".5"));
+    return texto.includes("min") ? numero / 60 : numero;
+}
+
+// Devuelve un elemento al azar de una lista
+function elegirAlAzar(lista) {
+    return lista[Math.floor(Math.random() * lista.length)];
+}
+
 if (botonAleatorio && resultadoAleatorio) {
     botonAleatorio.addEventListener("click", () => {
-        const todosLosJuegos = obtenerTodosLosJuegos();
-        const pendientes = todosLosJuegos.filter(j => localStorage.getItem(j.nombre) !== "completado");
+        const pendientes = obtenerTodosLosJuegos().filter(j => {
+            const estado = localStorage.getItem(j.nombre + "_estado");
+
+            return localStorage.getItem(j.nombre) !== "completado"
+                && estado !== "Abandonado"
+                && estado !== "Jugando";
+        });
 
         if (pendientes.length === 0) {
-            resultadoAleatorio.innerHTML = "🏆 ¡Completaste todos los juegos!";
+            resultadoAleatorio.innerHTML = "🏆 ¡No quedan juegos para sortear!";
             return;
         }
+
+        // Lista de consolas sin repetir: cada una tiene la misma probabilidad
+        const consolas = [...new Set(pendientes.map(j => j.consola))];
 
         botonAleatorio.disabled = true;
         resultadoAleatorio.classList.add("animando");
 
         let giros = 0;
-        const totalGiros = 20;
 
         const intervalo = setInterval(() => {
-            let temp = pendientes[Math.floor(Math.random() * pendientes.length)];
-            resultadoAleatorio.innerHTML = `🎰 ${temp.consola}`;
+            resultadoAleatorio.innerHTML = `🎰 ${elegirAlAzar(consolas)}`;
             giros++;
 
-            if (giros >= totalGiros) {
+            if (giros >= 20) {
                 clearInterval(intervalo);
                 resultadoAleatorio.classList.remove("animando");
                 botonAleatorio.disabled = false;
 
-                let elegidaConsola = pendientes[Math.floor(Math.random() * pendientes.length)].consola;
-                let pendientesConsola = pendientes.filter(j => coincideConsola(j.consola, elegidaConsola)).length;
+                const consolaElegida = elegirAlAzar(consolas);
+                const juegosConsola = pendientes.filter(j => j.consola === consolaElegida);
+
+                // Separar por duración de la historia principal
+                const cortos = juegosConsola.filter(j => convertirAHoras(j.duracion?.principal) <= 4);
+                const medios = juegosConsola.filter(j => {
+                    const horas = convertirAHoras(j.duracion?.principal);
+                    return horas > 4 && horas <= 20;
+                });
+                const largos = juegosConsola.filter(j => convertirAHoras(j.duracion?.principal) > 20);
+
+                // Primero cortos, si no hay, medios, y si no, largos
+                let candidatos = largos;
+                if (medios.length > 0) candidatos = medios;
+                if (cortos.length > 0) candidatos = cortos;
+
+                const juego = elegirAlAzar(candidatos);
+                const duracion = juego.duracion || {};
 
                 resultadoAleatorio.innerHTML = `
-                    🎉 Consola elegida:
+                    🎉 Tu juego elegido:
                     <br><br>
-                    🕹️ <strong>${elegidaConsola}</strong>
+                    🎮 <strong>${juego.nombre}</strong>
+                    <br>
+                    🕹️ ${consolaElegida}
                     <br><br>
-                    📌 ${pendientesConsola} juegos pendientes por completar
+                    🎯 Historia principal: ${duracion.principal || "N/A"}
+                    <br>
+                    ⭐ Historia + extras: ${duracion.extras || "N/A"}
+                    <br>
+                    🏆 100%: ${duracion.completo || "N/A"}
                 `;
             }
         }, 100);
     });
 }
-
-// --- Logros / Medallas ---
 function verificarLogros() {
     const completados = document.querySelectorAll('#lista-juegos input[type="checkbox"]:checked').length;
 
@@ -633,4 +705,22 @@ document.addEventListener("DOMContentLoaded", () => {
     actualizarEstadisticas();
     renderizarTop10();
     cargarJuegoActual();
+});
+
+// --- Mostrar la búsqueda arriba ---
+
+// Al escribir en el buscador, la lista sube
+buscador.addEventListener("input", () => {
+    if (buscador.value.trim() !== "") {
+        resultadoAleatorio.after(listaJuegos);
+    } else {
+        document.getElementById("porcentaje").after(listaJuegos);
+    }
+});
+
+// Al tocar una consola, la lista vuelve abajo
+botones.forEach(boton => {
+    boton.addEventListener("click", () => {
+        document.getElementById("porcentaje").after(listaJuegos);
+    });
 });

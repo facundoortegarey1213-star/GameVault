@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GameVault</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🎮 GameVault</h1>
+        <p>Mi biblioteca personal de juegos</p>
+    </header>
+
+    <!-- SECCIÓN JUEGO ACTUAL -->
+    <section id="seccion-jugando-ahora" class="card-jugando">
+        <div class="header-jugando">
+            <span class="badge-jugando">🔥 JUGANDO AHORA</span>
+        </div>
+        <div class="contenido-jugando" style="text-align: center; width: 100%;">
+            <h2 id="jugando-titulo">Cargando...</h2>
+            <p class="consola-tag" id="jugando-consola">-</p>
+            <p style="margin-top: 12px; color: #aaa; font-size: 1em;">⏱️ Duración: <strong id="jugando-duracion" style="color: #64dd17;">-</strong></p>
+        </div>
+    </section>
+
+    <!-- Panel de Stats -->
+    <div id="panel-estadisticas" class="card-stats">
+        <h2>📊 Mis Stats</h2>
+        <div class="grid-stats">
+            <p>⭐ Nota media: <strong id="stat-nota">0/5</strong></p>
+            <p>🏆 Más jugada: <strong id="stat-consola">-</strong></p>
+        </div>
+    </div>
+
+    <!-- SECCIÓN TOP 10 FAVORITOS -->
+    <section id="seccion-top10" class="top10-container">
+        <h2>🏆 Top 10 Favoritos (Hall of Fame)</h2>
+        <p style="color: #aaa; font-size: 0.9em; margin-bottom: 15px;">Elegí tus 10 juegos preferidos de la vida.</p>
+
+        <div id="lista-top10" class="top10-grid">
+            <!-- Se genera automáticamente desde JS -->
+        </div>
+    </section>
+
+    <main>
+        <h2>Selecciona una consola</h2>
+        <div class="consolas">
+            <button class="nintendo">NES</button>
+            <button class="nintendo">SNES</button>
+            <button class="sega">SEGA Mega Drive</button>
+            <button class="sega">Sega CD</button>
+            <button class="sega">Sega Saturn</button>
+            <button class="nintendo">Game Boy</button>
+            <button class="playstation">PlayStation</button>
+            <button class="nintendo">Nintendo 64</button>
+            <button class="nintendo">Game Boy Color</button>
+            <button class="playstation">PlayStation 2</button>
+            <button class="sega">Dreamcast</button>
+            <button class="nintendo">GameCube</button>
+            <button class="nintendo">Game Boy Advance</button>
+            <button class="nintendo">Nintendo Wii</button>
+            <button class="nintendo">Nintendo DS</button>
+            <button class="nintendo">Nintendo 3DS</button>
+            <button class="psp">PSP</button>
+            <button class="pc">PC</button>
+            
+        </div>
+    </main>
+
+    <div id="contador"></div>
+    <div id="progreso-total"></div>
+    <div id="barra-contenedor">
+        <div id="barra-progreso"></div>
+    </div>
+
+    <div id="ultimos-completados"></div>
+
+    <!-- Logros -->
+    <div id="contenedor-logros">
+        <h2>🏆 Logros Desbloqueados</h2>
+        <div id="grid-logros">
+            <div class="logro bloqueado" id="logro-1">
+                <span class="emoji">🥉</span>
+                <div class="logro-info">
+                    <h4>Primer Paso</h4>
+                    <p>Completá 1 juego</p>
+                </div>
+            </div>
+            <div class="logro bloqueado" id="logro-10">
+                <span class="emoji">🥈</span>
+                <div class="logro-info">
+                    <h4>Gamer Dedicado</h4>
+                    <p>Completá 10 juegos</p>
+                </div>
+            </div>
+            <div class="logro bloqueado" id="logro-25">
+                <span class="emoji">🥇</span>
+                <div class="logro-info">
+                    <h4>Coleccionista</h4>
+                    <p>Completá 25 juegos</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div style="margin: 15px 0;">
+        <button class="boton-archivo" onclick="exportarProgreso()">💾 Exportar progreso</button>
+        <input type="file" id="importarArchivo" style="display:none" onchange="importarProgreso(event)">
+        <button class="boton-archivo" onclick="document.getElementById('importarArchivo').click()">📂 Importar progreso</button>
+    </div>
+
+    <div id="porcentaje"></div>
+    <input type="text" id="buscador" placeholder="Buscar juego...">
+    <button id="juego-aleatorio">🎲 ¿Qué consola voy a jugar?</button>
+
+    <div id="resultado-aleatorio"></div>
+
+    <div id="lista-juegos"></div>
+
+    <script src="juegos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
